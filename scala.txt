@@ -1,0 +1,25 @@
+Types of variables in scala
+
+var : mutable
+val : immutable
+
+val a = 10
+var b = 30
+
+a=40 ==> error
+b=50 
+
+print(b) -->50 ->since var is mutable
+
+explicit datatype declaration
+
+var a:Int = 30
+
+data types
+
+Scala                   python
+Int			int
+Double			double
+Char			char
+String			string
+Boolean			boolean
